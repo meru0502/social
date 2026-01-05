@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>コーポレートサイト</title>
+</head>
+<body>
+  <header>
+    <a href="index.html" id="logo">
+      <img src="images/logo.png" alt="トップページに戻る">
+    </a>    
+   
+    <!-- PC用ナビゲーション -->
+    <nav id="nav-pc">
+      <ul>
+        <li><a href="mission.html">MISSION</a></li>
+        <li><a href="product.html">PRODUCT</a></li>
+        <li><a href=#aboutus>ABOUT US</a></li>
+        <li><a href=#vision>VISION</a></li>
+        <li><a href=#company>COMPANY</a></li>
+      </ul>
+    </nav>
+
+     <!-- スマホ用メニューボタン -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <nav class="nav" id="nav">
+      <ul>
+        <li><a href="index.html"><img src="images/logo.png" alt="トップページに戻る"></a></li>
+        <li><a href="mission.html">MISSION</a></li>
+        <li><a href="product.html">PRODUCT</a></li>
+        <li><a href=#aboutus>ABOUT US</a></li>
+        <li><a href=#vision>VISION</a></li>
+        <li><a href=#company>COMPANY</a></li>
+      </ul>
+    </nav>
+    <div class="overlay" id="overlay"></div>
+  </header>
+
+  <main>
+    <article>
+      <section id="main-visual">
+        <div id="main-message" class="fadein">
+          <h1>WORLD PEACE</h1>
+          <p>IT教育で世界を平和にする</p>
+        </div>
+        <div id="main-img">
+          <img class="fadein" src="images/index/index-main.png" alt="ファーストビュー">
+        </div>        
+      </section>
+
+      <section id="mission">
+        <div class="base-width">
+          <h2 class="index-h2">MISSION</h2>
+          <div id="mission-flex">
+            <div class="mission-content">
+              <div class="mission-img">
+                <img class="fadein" src="images/index/index-mission.png" alt="ミッション画像１">
+              </div>                
+              <div class="fadein">
+                <h3>世界平和の実現</h3>
+                <p>人類の悲願である世界平和。世界平和を脅かす様々な社会問題を解決するためには、
+                 イノベーションをどんどん起こしていく必要があります。SocialTechは、プログラミング教育を通してイノベーターを輩出することで、
+                 世界平和という大きなテーマに挑んでいきます。</p>
+              </div>
+            </div>
+            <div class="mission-content">
+              <div class="mission-img">
+                <img class="fadein" src="images/index/s2dgs.png" alt="ミッションs2dgs">
+              </div>                
+              <div class="fadein">
+                <h3>S2DGsの実現</h3>
+                <p>国連が掲げる「Sustainable Development Goals（持続可能な開発目標）」に含まれる17つのグローバル目標のうち、
+                 以下の5つの目標の実現をミッションとしてサービスを展開しています。</p>
+              </div>
+            </div>
+          </div>
+          <div id="mission-button" class="fadein">
+            <a href="mission.html">
+              <img src="images/button-more.png" alt="もっと見る">
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="product">
+        <div class="base-width">
+          <h2 class="index-h2-product">PRODUCT</h2>
+          <div class="product-flex">
+            <div id="product-left">
+              <div class="product-relative">
+                <div class="product-img">
+                  <img class="fadein" src="images/index/index-mantoman.png" alt="プログラミング教育">
+                </div>
+                  <div class="product-explain fadein">
+                      <span>MAN TO MAN</span>
+                      <h3>プログラミング教育</h3>
+                      <p>2013年より日本で唯一の専属講師によるマンツーマンのプログラミングレッスンを開始。
+                        AI/人工知能やウェブデザインの学習も可能です。</p>
+                  </div>
+                </div>
+
+              <div class="product-relative">
+                <div class="product-img">
+                  <img class="fadein" src="images/index/index-career.png" alt="人材紹介事業">
+                </div>
+                <div class="product-explain fadein">
+                    <span>CAREER</span>
+                    <h3>人材紹介事業</h3>
+                    <p>エンジニアへの転職に特化した履歴書や職務経歴書のアドバイスや面接対策を行い、
+                      豊富な求人の中から最適なキャリア選択を支援します。</p>
+                </div>
+              </div>
+            </div>
+
+            <div id="product-right">
+              <div class="product-relative">
+                <div class="product-img">
+                  <img class="fadein" src="images/index/index-media.png" alt="プログラミング学習メディア">
+                </div>                
+                <div class="product-explain fadein">
+                    <span>MEDIA</span>
+                    <h3>プログラミング学習メディア</h3>
+                    <p>月間200万人に読まれる日本最大級のプログラミング学習サイト「SocialTech Blog」や
+                      YouTubeチャネルにて学習情報を発信しています。</p>
+                </div>
+              </div>
+
+              <div class="product-relative">
+                <div class="product-img">
+                  <img class="fadein" src="images/index/index-b2b.png" alt="法人研修事業">
+                </div>                
+                <div class="product-explain fadein">
+                    <span>B2B</span>
+                    <h3>法人研修事業</h3>
+                    <p>社員のスキルアップ・資格取得・福利厚生を目的としたプログラミング法人研修。
+                      貴社の事業モデルに合わせた研修内容の提案を致します。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="poroduct-button">
+            <div class="fadein">
+              <a href="product.html" alt="もっと見る">
+                <img src="images/button-more.png" alt="もっと見る">
+              </a>    
+            </div>                    
+          </div>         
+        </div>
+      </section>
+
+      <section id="aboutus">
+        <div class="base-width">
+          <h2 class="index-h2">ABOUT US</h2>
+          <h3>3つの組織文化</h3>
+          <div class="culture-flex">
+            <table class="culture-table">
+              <tr class="fadein">
+                <td class="culture-num">01</td>
+                <th><span class="culture-en">FLEXIBLE</span><br>フレキシブル</th>
+              </tr>
+              <tr class=fadein>
+                <td></td>
+                <td>リモートワーク、フルフレックス、副業推奨など1人1人が最大限のパフォーマンスを発揮できる柔軟な働き方を促進しています。</td>
+              </tr>
+              
+              <tr class="fadein">
+                <td class="culture-num">02</td>
+                <th><span class="culture-en">TEAL</span><br>ティール</th>
+              </tr>
+              <tr class="fadein">
+                <td></td>
+                <td class="culture-detail">会社全体を1つの生命体として捉え、お互いが深く結びついた一階層型 組織として
+                  部署・チーム関係なく課題解決をできる組織を目指しています。</td>
+              </tr>
+              
+              <tr class="fadein">
+                <td class="culture-num">03</td>
+                <th><span class="culture-en">SELF RELIZATION</span><br>自己実現</th>
+              </tr>
+              <tr class="fadein">
+                <td></td>
+                <td>クオーター毎に経営・部署・個人ごとにOKRを設定し個人のキャリアと 会社の目指す方向の軌道修正を行っております。</td>
+              </tr>
+            </table>
+            
+            <div id="culture-img" class="fadein">
+              <img src="images/index/index-aboutus1.png" alt="笑顔で話し合う2人の女性">
+            </div>
+          </div>
+          
+          <div id="culture-img2" class="fadein">
+            <img src="images/index/index-aboutus2.png" alt="笑顔で話し合う3人の男女">
+          </div>          
+        </div>
+      </section>
+
+
+      <!-- VISION -->
+      <section id="vision">
+        <div class="base-width">
+          <h2 class="index-h2">VISION</h2>
+          <h3>7つの行動指針</h3>
+          <div class="vision-flex">
+            <div class="vision-box">
+              <div class="box"><img src="images/index/vision-01.png" alt="01"></div>
+              <div class="vision-explain fadein">
+                <h4>CUSTOMER IS BOSS</h4>
+                <h5>あなたのボスは顧客である</h5>
+                <p>私たちは常にお客様志向で行動し、お客様を喜ばせ、期待値を超えた感動を提供することを大切にします。</p>
+              </div>
+            </div>
+            
+            
+            <div class="vision-box">
+              <div class="box"><img src="images/index/vision-02.png" alt="02"></div>
+              <div class="vision-explain fadein">
+                <h4>MOVE FAST</h4>
+                <h5>早さは価値</h5>
+                <p>素早く試し、素早く実行することで新しい気付きや発見を見つけていきます。</p>
+              </div>                 
+            </div>
+
+
+            <div class="vision-box">
+              <div class="box"><img src="images/index/vision-03.png" alt="03"></div>
+              <div class="vision-explain fadein">
+                <h4>IMPACT DRIVEN</h4>
+                <h5>作業するのは仕事ではない</h5>
+                <p>問題から考え、成果とは何かを考え続け、インパクトのある成果を生むために仕事をしていきます。</p>
+              </div>                 
+            </div>
+
+
+            <div class="vision-box">
+              <div class="box"><img src="images/index/vision-04.png" alt="04"></div>
+              <div class="vision-explain fadein">
+                <h4>SAVE TIME, SAVE MONEY</h4>
+                <h5>浪費は命取りになる</h5>
+                <p>少ないコストでできる方法を考えます。お金だけでなく、人の時間をいただいている自覚を持ち、あらゆるリソースを有意義に活用します。</p>
+              </div>                 
+            </div>
+
+
+            <div class="vision-box">
+              <div class="box"><img src="images/index/vision-05.png" alt="05"></div>
+              <div class="vision-explain fadein">
+                <h4>BE GENTLE</h4>
+                <h5>「優しくない」をなくす</h5>
+                <p>社会をすこしずつ優しくしていきます。自分、家族、同僚、顧客、他人、全ての人に優しくいることを心がけます。</p>
+              </div>                 
+            </div>
+
+
+            <div class="vision-box">
+              <div class="box"><img src="images/index/vision-06.png" alt="06"></div>
+              <div class="vision-explain fadein">
+                <h4>ABC</h4>
+                <h5>当たり前の事をバカにせずにちゃんとやる</h5>
+                <p>礼儀、健康、嘘をつかない。当たり前の事が出来ているかを常に自問し、当たり前の基準を高く持って行動します。</p>
+              </div>                 
+            </div>
+
+
+            <div class="vision-box">
+              <div class="box"><img src="images/index/vision-07.png" alt="07"></div>
+              <div class="vision-explain fadein">
+                <h4>ZTI</h4>
+                <h5>絶対的当事者意識</h5>
+                <p>役職や役割に応じた相対的な当事者意識ではなく、自身の身で起こることすべてに対する絶対的な当事者意識を持ちます。</p>
+              </div>                 
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+
+
+      <section id="company">
+        <div class="base-width">
+        <h2 class="index-h2">COMPANY</h2>
+        <h3>会社概要</h3>
+        <table id="company-table">
+          <tr class="fadein">
+            <th class="tableheader tableheader-first">会社名</th>
+            <td class="cell cell-first">株式会社SocialTech</td>
+          </tr>
+          <tr class="fadein">
+            <th class="tableheader">所在地</th>
+            <td class="cell sp-fontsize">〒101-0022 東京都千代田区神田練塀町300番地 住友不動産秋葉原駅前ビル5F<br>JR「秋葉原駅」より徒歩1分</td>
+          </tr>
+          <tr class="fadein">
+            <th class="tableheader">代表者</th>
+            <td class="cell">代表取締役 田中 太郎</td>
+          </tr>
+          <tr class="fadein">
+            <th class="tableheader">設立</th>
+            <td class="cell">2015年3月19日</td>
+          </tr>
+        </table>
+
+        <iframe class="fadein" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.068855133681!2d139.77207767578852!3d35.69992317258122!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188fee13660e23%3A0x77137876edf742ac!2z5L2P5Y-L5LiN5YuV55Sj56eL6JGJ5Y6f6aeF5YmN44OT44Or!5e0!3m2!1sja!2sjp!4v1756543905784!5m2!1sja!2sjp" 
+        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>        
+      </section>
+    </article>
+  </main>
+
+  <!-- フッター -->
+  <footer>
+    <div class="footer-logo">
+      <a href="index.html"><img src="images/logo-sp.png" alt="SocialTech"></a>
+    </div>
+    <div class="footer-link">
+      <a href="mission.html">MISSION</a>
+      <a href="product.html">PRODUCT</a>
+      <a href=#aboutus>ABOUT US</a>
+      <a href=#vision>VISION</a>
+      <a href=#company>COMPANY</a>
+    </div>
+      <div class="sns-btns">
+      <a href="https://www.facebook.com/sejuku2013">
+        <img src="images/button-facebook.png" alt="Facebookのリンク">
+      </a>
+      <a href="https://twitter.com/samuraijuku">
+        <img src="images/button-twitter.png" alt="Twitterのリンク">
+      </a>
+      <a href="https://www.youtube.com/channel/UCCFOQO5aDK0xXam4cUQXT8g">
+        <img src="images/button-youtube.png" alt="YouTubeのリンク">
+      </a>
+    </div>
+    <div>
+    <p id="copyright">&copy;2021 SocialTech, Inc. All Rights Reserved.</p>
+    </div>
+    
+  </footer>
+  
+ <script src="script.js"></script>
+</body>
+</html>
